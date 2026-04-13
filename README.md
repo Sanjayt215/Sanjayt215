@@ -1,16 +1,19 @@
-# Hi, I'm Sanjay 👋
+<h1 align="center">
+  Hi 👋, I'm Sanjay
+</h1>
 
-🎓 BTech Artificial Intelligence & Machine Learning Student  
-💻 Full Stack Developer | 🤖 AI/ML Enthusiast  
-🚀 Building real-world AI-powered and scalable web applications  
+<h3 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=BTech+AIML+Student;Full+Stack+Developer;Building+AI+Powered+Applications;Learning+MLOps+%26+LLM+Systems&center=true&width=500&height=45">
+</h3>
 
 ---
 
 ## 🚀 About Me
-- 🔭 Currently working on AI-powered adaptive learning systems  
-- 🌱 Learning MLOps, LLM workflows, and scalable AI pipelines  
-- 💡 Passionate about solving real-world problems using AI + Web technologies  
-- ⚡ Strong in full-stack + data-driven system design  
+- 🎓 BTech Artificial Intelligence & Machine Learning  
+- 💻 Full Stack Developer (React, Node.js, Flask)  
+- 🤖 Building AI/ML and LLM-powered applications  
+- 🌱 Currently learning **MLOps, RAG, and scalable AI systems**  
+- ⚡ Passionate about solving real-world problems  
 
 ---
 
@@ -51,16 +54,23 @@
 ---
 
 ### 🚑 Smart Response Resource Coordination
-- Real-time emergency response system with priority scoring  
+- Real-time emergency system with priority scoring  
 - Map-based tracking + resource allocation  
 - 🔗 https://github.com/Sanjayt215/Smart-Response-Resource-Coordination  
 
 ---
 
-### 🛒 Firecracker E-Commerce Platform
-- Full-stack MERN application with authentication & payments  
-- Admin dashboard + order management  
+### 🛒 Firecracker Store
+- Full-stack MERN e-commerce platform with admin dashboard  
+- Includes authentication, cart, and UPI payment system  
 - 🔗 https://github.com/Sanjayt215/Firecracker-Store  
+
+---
+
+## 🧠 Currently Learning
+- MLOps (model deployment & pipelines)  
+- LLM applications & RAG systems  
+- FastAPI & scalable AI APIs  
 
 ---
 
@@ -70,4 +80,4 @@
 
 ---
 
-⭐️ Always building. Always learning. Always improving.
+<h3 align="center">🚀 Always building. Always learning.</h3>
