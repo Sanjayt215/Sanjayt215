@@ -66,10 +66,13 @@
 
 ## 📊 GitHub Stats
 
-![Sanjay's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sanjayt215&show_icons=true&theme=radical)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sanjayt215&show_icons=true&theme=radical" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjayt215&layout=compact&theme=radical)
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjayt215&layout=compact&theme=radical" />
+</p>
 ---
 
 ## 🤝 Connect With Me
