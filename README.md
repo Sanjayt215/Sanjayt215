@@ -1,9 +1,7 @@
-<h1 align="center">
-  Hi 👋, I'm Sanjay
-</h1>
+<h1 align="center">Hi 👋, I'm Sanjay</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=BTech+AIML+Student;Full+Stack+Developer;Building+AI+Powered+Applications;Learning+MLOps+%26+LLM+Systems&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=BTech+AIML+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast;Learning+MLOps+%26+LLM+Systems;Building+Real+World+Projects🚀&center=true&width=600&height=45">
 </h3>
 
 ---
@@ -11,9 +9,16 @@
 ## 🚀 About Me
 - 🎓 BTech Artificial Intelligence & Machine Learning  
 - 💻 Full Stack Developer (React, Node.js, Flask)  
-- 🤖 Building AI/ML and LLM-powered applications  
-- 🌱 Currently learning **MLOps, RAG, and scalable AI systems**  
+- 🤖 Building AI-powered and scalable applications  
+- 🌱 Currently learning **MLOps, RAG, FastAPI, LLM systems**  
 - ⚡ Passionate about solving real-world problems  
+
+---
+
+## 👀 Profile Views
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sanjayt215&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
@@ -44,25 +49,25 @@
 
 ---
 
-## 📌 Featured Projects
+## 🔥 Featured Projects
 
-### 🔥 AI & ML Adaptive Learning Platform
-- Personalized learning system with adaptive quizzes & AI tutor  
-- Flask + React architecture with ML-based weak-area detection  
+### 🤖 AI & ML Adaptive Learning Platform
+- Personalized learning with AI tutor & adaptive quizzes  
+- Built using Flask + React with ML-based analysis  
 - 🔗 https://github.com/Sanjayt215/AI-ML-Adaptive-Learning-Platform  
 
 ---
 
 ### 🚑 Smart Response Resource Coordination
-- Real-time emergency system with priority scoring  
-- Map-based tracking + resource allocation  
+- Emergency response system with real-time tracking  
+- Priority scoring & map-based resource allocation  
 - 🔗 https://github.com/Sanjayt215/Smart-Response-Resource-Coordination  
 
 ---
 
 ### 🛒 Firecracker Store
-- Full-stack MERN e-commerce platform with admin dashboard  
-- Includes authentication, cart, and UPI payment system  
+- Full-stack MERN e-commerce platform  
+- Authentication, cart, admin dashboard, UPI payments  
 - 🔗 https://github.com/Sanjayt215/Firecracker-Store  
 
 ---
@@ -74,10 +79,30 @@
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Activity Graph
 
-- 🔗 LinkedIn: https://linkedin.com/in/sanjay-t-3076b03a8  
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjayt215&theme=react-dark" />
+</p>
 
 ---
 
-<h3 align="center">🚀 Always building. Always learning.</h3>
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sanjayt215&theme=radical" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/sanjay-t-3076b03a8">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">🚀 Always building. Always improving. Always learning.</h3>
